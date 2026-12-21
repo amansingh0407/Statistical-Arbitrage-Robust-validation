@@ -1,0 +1,38 @@
+# Frozen for development-only integration; Phase 3 will separately lock final parameters.
+research:
+  development_start: "2018-01-01"
+  development_end_exclusive: "2020-01-01"
+  validation_end_exclusive: "2023-01-01"
+  holdout_end_exclusive: "2026-01-01"
+  train_days: 252
+  test_days: 63
+  z_window: 60
+  entry_z: 2.0
+  exit_z: 0.25
+  stop_z: 4.0
+  max_holding_sessions: 30
+  max_pairs: 5
+  max_candidates: 300
+  smoke_candidate_budget: 60
+  smoke_folds: 2
+  coint_p_threshold: 0.05
+  adf_p_threshold: 0.05
+  adf_lag: 1
+  beta_min: 0.10
+  beta_max: 5.0
+  kalman_initial_obs: 60
+  kalman_alpha_q: 0.01
+  kalman_beta_q: 0.05
+  # Native-currency median close*volume proxy. Not a capacity study.
+  min_median_notional:
+    india: 10000000
+    usa: 1000000
+portfolio:
+  initial_capital: 1000000.0
+  target_gross: 0.95
+  max_gross_at_order: 1.0
+  transaction_bps: 15.0
+  annual_short_borrow_bps: 100.0
+  annual_negative_cash_bps: 500.0
+  annual_risk_free_bps: 0.0
+  sessions_per_year: 252

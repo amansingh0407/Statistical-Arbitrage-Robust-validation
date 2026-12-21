@@ -1,0 +1,23 @@
+# Baseline protocol. Freeze after Phase 1 data audit, before measuring returns.
+data:
+  start: "2010-01-01"
+  end_exclusive: "2026-01-01"
+  smoke_start: "2024-01-01"
+  smoke_end_exclusive: "2024-07-01"
+  retries: 2
+  delay_seconds: 0.35
+  min_download_fraction: 0.8
+  min_training_coverage: 0.95
+  min_full_year_sessions: 200
+  min_eligible_symbols: 10
+research:
+  development_end_exclusive: "2016-01-01"
+  walk_forward_end_exclusive: "2023-01-01"
+  holdout_end_exclusive: "2026-01-01"
+  train_days: 252
+  test_days: 63
+  z_entry: 2.0
+  z_exit: 0.25
+  z_stop: 4.0
+  one_way_cost_bps: [0, 5, 15, 30, 50, 100]
+  random_seed: 42

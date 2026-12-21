@@ -1,0 +1,10 @@
+name: S&P 500
+currency: USD
+calendar_symbol: "^GSPC"
+benchmark_symbol: SPY
+benchmark_description: S&P 500 ETF adjusted-price proxy; not the official total-return index
+snapshot_urls:
+  - https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+snapshot_min_count: 490
+snapshot_max_count: 520
+smoke_symbols: ["AAPL", "MSFT", "JPM"]

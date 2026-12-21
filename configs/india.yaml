@@ -1,0 +1,11 @@
+name: Nifty 50
+currency: INR
+calendar_symbol: "^NSEI"
+benchmark_symbol: "NIFTYBEES.NS"
+benchmark_description: Nifty 50 ETF adjusted-price proxy; not the official TRI
+snapshot_urls:
+  - https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv
+  - https://www.niftyindices.com/IndexConstituent/ind_nifty50list.csv
+snapshot_min_count: 49
+snapshot_max_count: 55
+smoke_symbols: ["RELIANCE.NS", "TCS.NS", "INFY.NS"]

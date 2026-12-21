@@ -1,0 +1,50 @@
+{
+  "captured_at_utc": "2026-12-21T16:00:30.736604+00:00",
+  "files": {
+    "india_intervals.csv": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/broad/intervals/NIFTY50.csv",
+      "sha256": "7cc72fafb8cc5dfa7622abf1d39f4ed5cbe2e58d7d34766a952198dd134aff10",
+      "bytes": 5491
+    },
+    "india_changes.csv": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/broad/changes/NIFTY50.csv",
+      "sha256": "eb8bfae5820891f226dcd01ff1ff6e550ddc96f89c285fc05d5064985839b55e",
+      "bytes": 16133
+    },
+    "india_validation.csv": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/broad/validation/NIFTY50.csv",
+      "sha256": "09ed49dfa369307e28d4462f8c0f53c9826b5f7830f09c92584199a6e5c7f38d",
+      "bytes": 4469
+    },
+    "india_coverage.md": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/broad/coverage.md",
+      "sha256": "4c9d9571486cdc80201f1cc1359af7c5a828410d3757cb825170df8a443d6a00",
+      "bytes": 9585
+    },
+    "india_license.txt": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/LICENSE",
+      "sha256": "d6ac669a46f2c53ffbfb1ee1fd4bca1d759211a83c42f3998d061ca17f93a911",
+      "bytes": 1068
+    },
+    "usa_snapshots.csv": {
+      "url": "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes%20%28Updated%29.csv",
+      "sha256": "5e882cf7923667759726439a7ffcfee6432b52b83ca36f7419f5d530c2e29a48",
+      "bytes": 2785450
+    },
+    "usa_license.txt": {
+      "url": "https://raw.githubusercontent.com/fja05680/sp500/master/LICENSE",
+      "sha256": "a0a71da320f7c856f189569ddb5c46a576cf02caae28ead6c40a27c0de006992",
+      "bytes": 1100
+    },
+    "usa_crosscheck.csv": {
+      "url": "https://raw.githubusercontent.com/lawcal/sp500-components-history/main/data/components_history.csv",
+      "sha256": "36d167bbd100499a28ebbac5febbfd5571fdfd94b1f9c3adbf5be0c9f2a46bf8",
+      "bytes": 75431
+    },
+    "usa_crosscheck_license.txt": {
+      "url": "https://raw.githubusercontent.com/lawcal/sp500-components-history/main/LICENSE",
+      "sha256": "fa97f6690f572e7ec77c0d4db5dccb8c2a4287a9dc6971c733950a039e59e211",
+      "bytes": 1067
+    }
+  }
+}

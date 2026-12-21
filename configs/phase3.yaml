@@ -1,0 +1,24 @@
+# Phase 3 research protocol: fixed before validation, no parameter selection.
+periods:
+  validation: ["2020-01-01", "2023-01-01"]
+  holdout: ["2023-01-01", "2026-01-01"]
+inference:
+  alpha: 0.05
+  bootstrap_replicates: 4000
+  block_lengths: [20, 60]
+  primary_block: 20
+  seed: 20261221
+  pair_fdr_alpha: 0.05
+sensitivity:
+  # Actual engine reruns, not return addbacks.
+  transaction_bps: [5.0, 30.0, 60.0]
+  high_borrow_bps: 500.0
+  entry_z: [1.5, 2.5]
+  z_window: [40, 90]
+  matched_stock_cap: 40
+  matched_seeds: [1049, 2053, 3079]
+  stale_haircut_per_session: 0.01
+  minimum_quote_fraction: 0.90
+  benchmark_trend_sessions: 63
+  benchmark_vol_sessions: 20
+  benchmark_high_vol: 0.25

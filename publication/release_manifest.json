@@ -1,0 +1,48 @@
+{
+  "author": "Aman Singh",
+  "baseline_closed_trades": {
+    "development": 435,
+    "holdout": 671,
+    "validation": 666
+  },
+  "created_at_utc": "2026-12-21T17:33:48.255262+00:00",
+  "files": {
+    "README.md": "b71f7835b04383037ec75b5029c19804d3dae6de52514741f8d3c7d808ba7ac5",
+    "bootstrap_intervals.csv": "b0816988b381a9d3fc16270e634fd28918236b0ebbc32edaced5be3ade3a4941",
+    "formation_diagnostics.csv": "c09745135d5b2342810b624c59d4e8ef8487ed4af30056fce741f7f2af2fdff6",
+    "index.html": "2f22114e55594bc4c7a5eff0cc96fa479ff977d15be82e688b64e18ed9d2fa6b",
+    "paired_differences.csv": "1179f5379ca29ccd471a78746939cf9426e50f62635c671340dfbf6a4f2937f2",
+    "portfolio_paths.csv": "1d053f594adbe7cc21b80a65b5f60caf59cdc0c36be4cc0543b428dfa4b7387f",
+    "primary_inference.csv": "b3a9c00c66a14f6b34287ef14f29a7a84b14d3a0eb7f43a74ad7052c2658b862",
+    "regime_diagnostics.csv": "fcb0909042d22ec6b43727ec2e366bda83b56193d045e795aaca57651f755a85",
+    "research_paper.md": "90185847a1a2995596da727c6cab57907e1f3bc912ada695dbaa261bceb960a7",
+    "research_paper.pdf": "18ebad10a971491567caf46da38977bc4f020da1dc6efcbb747e6b87a6154304",
+    "results.csv": "1513f07ce5b0df39ae136aa38895aad1918d28422f10b3b7126f56132a9b43d6"
+  },
+  "paper_pages": 8,
+  "primary_holdout_rejections": 0,
+  "publication_dependencies": {
+    "pypdf": "6.21.4",
+    "reportlab": "4.5.1"
+  },
+  "source": {
+    "development_summary_sha256": "33dd26d2ab88db96d4ca581c5bf4011ffb8a58a4612fc862bbeb746c96a389db",
+    "frozen_dependencies": {
+      "PyYAML": "6.0.5",
+      "numpy": "2.5.5",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0"
+    },
+    "frozen_python": "3.12.10",
+    "holdout_attempt_sha256": "1fc14bcaacb0ce780c9f04324f460ddc4bc111d3371f901a32817729f7baae42",
+    "holdout_attempted_at_utc": "2026-12-21T17:14:00.522055+00:00",
+    "holdout_completed_at_utc": "2026-12-21T17:14:36.176780+00:00",
+    "holdout_lock_sha256": "9501e787d274fc549397971ad0d53a575217abd9b7e820ee23b73fe0c8ba31da",
+    "holdout_summary_sha256": "e7e5d93065fbc957c2d7d6074661ef05bc04eaed6a26279c5a14f373371a00fe",
+    "locked_at_utc": "2026-12-21T17:13:48.587794+00:00",
+    "study_manifest_sha256": "6564b6f1502f01f58e39331c7443b0c187f454d4cc5a8d128b23d60101547356",
+    "validation_summary_sha256": "93e31be622ef5eb3105ca4777a344f405241934fad112aeda517ece89ba15177"
+  },
+  "status": "PUBLICATION_COMPLETE"
+}

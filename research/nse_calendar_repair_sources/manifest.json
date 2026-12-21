@@ -1,0 +1,35 @@
+{
+  "retrieved_at_utc": "2026-12-21T16:15:47.825961+00:00",
+  "files": {
+    "nse_bhavcopy_20250317.zip": {
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20250317_F_0000.csv.zip",
+      "sha256": "88ae7a29601d21a47ed7cacbb8df332a117857f608900bb91674d884b5fd977f",
+      "bytes": 169010
+    },
+    "nse_bhavcopy_20250318.zip": {
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20250318_F_0000.csv.zip",
+      "sha256": "e311ccec13a8a0c800fa7edbfbebcb706cb344f518113c7736d1ab563437a12d",
+      "bytes": 170727
+    },
+    "nse_bhavcopy_20250319.zip": {
+      "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20250319_F_0000.csv.zip",
+      "sha256": "2560013ac727735acdd0c18e641fec76fafb7a716b6110dbf4dbf3f32a403854",
+      "bytes": 169286
+    },
+    "india_symbol_map.csv": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/symbol_map.csv",
+      "sha256": "57551f99d6ff947c4e4f3659499410753add717366214a73e004b26cf6f0d155",
+      "bytes": 159800
+    },
+    "india_symbol_map_license.txt": {
+      "url": "https://raw.githubusercontent.com/marketcalls/india-index-pit-universe/main/LICENSE",
+      "sha256": "d6ac669a46f2c53ffbfb1ee1fd4bca1d759211a83c42f3998d061ca17f93a911",
+      "bytes": 1068
+    },
+    "nse_index_20250318.csv": {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_18032025.csv",
+      "sha256": "008c644100a9c055f06d0a76f304dc9175eaa56b1afc496a6bff1e8da5fb0323",
+      "bytes": 14645
+    }
+  }
+}
